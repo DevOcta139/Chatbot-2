@@ -1,0 +1,174 @@
+
+> my-app@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use by process 16528, using available port 3007 instead.
+   ▲ Next.js 15.4.1
+   - Local:        http://localhost:3007
+   - Network:      http://10.5.0.2:3007
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 5.7s
+   Reload env: .env
+   Reload env: .env
+   Reload env: .env
+   Reload env: .env
+ in 5.8s (295 modules)
+User query: show me shirts
+ POST /api/customer-assistant 200 in 6329ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EPERM: operation not permitted, rename 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot\.next\cache\webpack\client-development\1.pack.gz_' -> 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot\.next\cache\webpack\client-development\1.pack.gz'
+User query: 1
+ POST /api/customer-assistant 200 in 30ms
+User query: shirts
+Checking product 670: type="simple", attributes=0
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 670: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:616:25)
+    at async handleRecommendationMode (src\app\api\customer-assistant\route.ts:354:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1010:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+Checking product 554: type="variable", attributes=0
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 554: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:616:25)
+    at async handleRecommendationMode (src\app\api\customer-assistant\route.ts:354:13)
+    at async POST    Reload env: .env
+ ✓ Compiled in 1379ms (439 modules)
+   Reload env: .env
+ ✓ Compiled in 273ms (439 modules)
+   Reload env: .env
+ ✓ Compiled in 282ms (439 modules)
+   Reload env: .env
+ ✓ Compiled in 595ms (439 modules)
+ ⨯ Module not found: Error: Can't resolve 'next-flight-client-entry-loader' in 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot'
+ ⨯ Module not found: Error: Can't resolve 'next-swc-loader' in 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot\.next\cache\webpack\client-development\6.pack.gz_' -> 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot\.next\cache\webpack\client-development\6.pack.gz'
+or(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+Checking product 301: type="variable", attributes=0
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 301: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:616:25)
+    at async handleRecommendationMode (src\app\api\customer-assistant\route.ts:354:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1010:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+Checking product 280: type="variable", attributes=0
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 280: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:616:25)
+    at async handleRecommendationMode (src\app\api\customer-assistant\route.ts:354:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1010:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+Checking product 259: type="variable", attributes=0
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 259: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:616:25)
+    at async handleRecommendationMode (src\app\api\customer-assistant\route.ts:354:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1010:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+ POST /api/customer-assistant 200 in 8004ms
+User query: shirts
+ POST /api/customer-assistant 200 in 27ms
+ ✓ Compiled in 855ms (108 modules)
+ ✓ Compiled in 440ms (108 modules)
+ ✓ Compiled in 741ms (108 modules)
+ ✓ Compiled in 30ms
+ ✓ Compiled /api/customer-assistant in 317ms (108 modules)
+User query: clothing
+ POST /api/customer-assistant 200 in 609ms
+User query: 2
+ POST /api/customer-assistant 200 in 25ms
+User query: hoodies under 70
+Fetching variations for product 301
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 301: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:615:27)
+    at async handleFilterMode (src\app\api\customer-assistant\route.ts:475:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1037:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+Fetching variations for product 280
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 280: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:615:27)
+    at async handleFilterMode (src\app\api\customer-assistant\route.ts:475:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1037:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+Fetching variations for product 259
+WordPress API request failed: WordPress API error: 401 Unauthorized
+Failed to fetch variations for product 259: Error: WordPress API error: 401 Unauthorized
+    at WordPressAPI.makeRequest (src\libs\wordpress-api.ts:169:14)
+    at async WordPressAPI.getProductVariations (src\libs\wordpress-api.ts:201:49)
+    at async generateProductCards (src\app\api\customer-assistant\route.ts:615:27)
+    at async handleFilterMode (src\app\api\customer-assistant\route.ts:475:13)
+    at async POST (src\app\api\customer-assistant\route.ts:1037:19)
+  167 |
+  168 |       if (!response.ok) {
+> 169 |         throw new Error(`WordPress API error: ${response.status} ${response.statusText}`);
+      |              ^
+  170 |       }
+  171 |
+  172 |       return await response.json();
+ POST /api/customer-assistant 200 in 4576ms
+   Reload env: .env
+ ✓ Compiled in 488ms (187 modules)
+   Reload env: .env
+ ✓ Compiled in 143ms (187 modules)
+   Reload env: .env
+ ✓ Compiled in 164ms (187 modules)
+   Reload env: .env
+ ✓ Compiled in 204ms (187 modules)
+ ⨯ Module not found: Error: Can't resolve 'next-flight-client-entry-loader' in 'C:\Users\HP\Desktop\Plugin Website\my-app\CustomerAssistant\Customer-Assistant\Chatbot'

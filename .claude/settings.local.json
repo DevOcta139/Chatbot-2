@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm run build:*)",
+      "Bash(pkill:*)",
+      "Bash(ls:*)",
+      "Bash(rm:*)",
+      "Bash(npm run dev:*)",
+      "WebSearch",
+      "WebFetch(domain:woocommerce.github.io)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 10 tail -f dev.log)",
+      "Bash(curl:*)"
+    ],
+    "deny": []
+  }
+}
